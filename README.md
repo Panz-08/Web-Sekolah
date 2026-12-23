@@ -3,7 +3,16 @@
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
 Website profil sekolah statis untuk **SMK Alpanza Bogor**. Halaman ini menampilkan
-informasi sekolah, program keahlian, fasilitas, berita, dan informasi PPDB.
+informasi sekolah, program keahlian, fasilitas, galeri, PPDB, dan FAQ.
+
+## Fitur
+
+- Navigasi responsif dengan penanda bagian aktif saat scroll.
+- Modal detail untuk tiap program keahlian.
+- Formulir pendaftaran cepat PPDB yang menyusun pesan WhatsApp otomatis
+  (tanpa backend, data tidak disimpan di website).
+- Bagian FAQ dengan accordion Bootstrap.
+- Animasi AOS dan tombol kembali ke atas.
 
 ## Teknologi
 
