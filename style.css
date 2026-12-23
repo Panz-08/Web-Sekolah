@@ -947,6 +947,89 @@ footer .foot-contact-row i { color: var(--secondary); margin-top: 2px; font-size
 .scroll-top.show { opacity: 1; visibility: visible; }
 .scroll-top:hover { background: var(--primary); color: var(--white); transform: translateY(-4px); }
 
+/* PPDB quick form */
+.ppdb-form-card {
+    margin-top: 8px;
+}
+
+.ppdb-form-card h3 {
+    margin-bottom: 10px;
+}
+
+.ppdb-form-note {
+    color: rgba(255,255,255,0.7);
+    font-size: 0.9rem;
+    margin-bottom: 20px;
+}
+
+.ppdb-form-card .form-label {
+    color: rgba(255,255,255,0.85);
+    font-size: 0.85rem;
+    font-weight: 600;
+    margin-bottom: 6px;
+}
+
+.ppdb-form-card .form-control,
+.ppdb-form-card .form-select {
+    background: rgba(255,255,255,0.94);
+    border: 1px solid rgba(255,255,255,0.25);
+    color: var(--primary-deep);
+    border-radius: var(--radius-sm);
+    padding: 11px 14px;
+}
+
+.ppdb-form-card .form-control:focus,
+.ppdb-form-card .form-select:focus {
+    border-color: var(--secondary);
+    box-shadow: 0 0 0 3px rgba(245,158,11,0.25);
+}
+
+.ppdb-form-card .btn-wa {
+    margin-top: 6px;
+}
+
+.ppdb-form-status {
+    min-height: 1.3em;
+    margin: 10px 0 0;
+    color: rgba(255,255,255,0.85);
+    font-size: 0.86rem;
+    text-align: center;
+}
+
+/* FAQ */
+.faq-accordion .accordion-item {
+    border: 1px solid rgba(30,64,175,0.12);
+    border-radius: var(--radius-md) !important;
+    overflow: hidden;
+    margin-bottom: 12px;
+    background: var(--white);
+    box-shadow: var(--card-shadow);
+}
+
+.faq-accordion .accordion-button {
+    font-weight: 600;
+    color: var(--primary-deep);
+    padding: 18px 20px;
+    background: var(--white);
+}
+
+.faq-accordion .accordion-button:not(.collapsed) {
+    color: var(--primary);
+    background: rgba(30,64,175,0.06);
+    box-shadow: none;
+}
+
+.faq-accordion .accordion-button:focus {
+    box-shadow: 0 0 0 3px rgba(245,158,11,0.3);
+}
+
+.faq-accordion .accordion-body {
+    color: #475569;
+    font-size: 0.93rem;
+    line-height: 1.7;
+    padding-top: 4px;
+}
+
 /* Utilities */
 .text-secondary-color { color: var(--secondary) !important; }
 .bg-primary-custom    { background: var(--primary) !important; }

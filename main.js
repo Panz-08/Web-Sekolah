@@ -139,3 +139,36 @@ document.querySelectorAll('.gallery-item').forEach(item => {
         if (src) window.open(src, '_blank');
     });
 });
+
+
+// PPDB quick registration form: compose a WhatsApp message client-side
+(function () {
+    const form   = document.getElementById('ppdbForm');
+    const status = document.getElementById('ppdbStatus');
+    if (!form) return;
+
+    const WA_NUMBER = '6282222222229';
+
+    form.addEventListener('submit', (event) => {
+        event.preventDefault();
+
+        if (!form.checkValidity()) {
+            form.reportValidity();
+            if (status) status.textContent = 'Lengkapi dulu semua data yang wajib diisi, ya.';
+            return;
+        }
+
+        const data = new FormData(form);
+        const pesan = [
+            'Halo, saya ingin mendaftar PPDB SMK Alpanza Bogor 2026.',
+            `Nama: ${String(data.get('nama') || '').trim()}`,
+            `Asal sekolah: ${String(data.get('sekolah') || '').trim()}`,
+            `Pilihan jurusan: ${String(data.get('jurusan') || '').trim()}`,
+            `Nomor WhatsApp: ${String(data.get('wa') || '').trim()}`,
+        ].join('\n');
+
+        const url = `https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(pesan)}`;
+        if (status) status.textContent = 'Membuka WhatsApp...';
+        window.open(url, '_blank', 'noopener');
+    });
+})();

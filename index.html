@@ -67,6 +67,7 @@
                 <li class="nav-item"><a class="nav-link" href="#fasilitas">Fasilitas</a></li>
                 <li class="nav-item"><a class="nav-link" href="#gallery">Galeri</a></li>
                 <li class="nav-item"><a class="nav-link" href="#contact">Kontak</a></li>
+                <li class="nav-item"><a class="nav-link" href="#faq">FAQ</a></li>
                 <li class="nav-item">
                     <a class="nav-link nav-cta" href="#ppdb">
                         <i class="bi bi-pencil-square me-1"></i>Daftar PPDB 2026
@@ -433,6 +434,147 @@
                 </div>
             </div>
         </div>
+
+        <div class="row mt-4">
+            <div class="col-lg-10 mx-auto" data-aos="fade-up">
+                <div class="ppdb-card ppdb-form-card">
+                    <h3><i class="bi bi-person-plus"></i>Formulir Pendaftaran Cepat</h3>
+                    <p class="ppdb-form-note">Isi data singkat di bawah ini, lalu formulir akan dikirim melalui WhatsApp ke panitia PPDB. Belum ada data yang tersimpan di website.</p>
+                    <form id="ppdbForm">
+                        <div class="row g-3">
+                            <div class="col-md-6">
+                                <label class="form-label" for="ppdbNama">Nama Lengkap</label>
+                                <input class="form-control" id="ppdbNama" name="nama" type="text"
+                                       required maxlength="80" placeholder="Contoh: Alpanza Pratama">
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label" for="ppdbSekolah">Asal Sekolah</label>
+                                <input class="form-control" id="ppdbSekolah" name="sekolah" type="text"
+                                       required maxlength="80" placeholder="Contoh: SMP Negeri 1 Gunung Putri">
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label" for="ppdbJurusan">Pilihan Jurusan</label>
+                                <select class="form-select" id="ppdbJurusan" name="jurusan" required>
+                                    <option value="" selected disabled>Pilih jurusan</option>
+                                    <option value="Teknik Komputer &amp; Jaringan (TKJ)">Teknik Komputer &amp; Jaringan (TKJ)</option>
+                                    <option value="Teknik Kendaraan Ringan (TKR)">Teknik Kendaraan Ringan (TKR)</option>
+                                    <option value="Akuntansi &amp; Keuangan Lembaga (AKL)">Akuntansi &amp; Keuangan Lembaga (AKL)</option>
+                                </select>
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label" for="ppdbWa">Nomor WhatsApp Orang Tua/Wali</label>
+                                <input class="form-control" id="ppdbWa" name="wa" type="tel"
+                                       required inputmode="numeric" pattern="[0-9+\-\s]{9,16}"
+                                       placeholder="Contoh: 081234567890">
+                            </div>
+                            <div class="col-12">
+                                <button class="btn-wa" type="submit">
+                                    <i class="bi bi-whatsapp"></i>Kirim Formulir via WhatsApp
+                                </button>
+                                <p class="ppdb-form-status" id="ppdbStatus" role="status" aria-live="polite"></p>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq" class="section-pad">
+    <div class="container">
+        <div class="section-header" data-aos="fade-up">
+            <span class="section-eyebrow">FAQ</span>
+            <h2 class="section-title-text">Pertanyaan yang Sering Diajukan</h2>
+            <p class="section-desc">Jawaban singkat seputar PPDB dan kegiatan sekolah.</p>
+        </div>
+
+        <div class="row justify-content-center">
+            <div class="col-lg-9" data-aos="fade-up">
+                <div class="accordion faq-accordion" id="faqAccordion">
+                    <div class="accordion-item">
+                        <h3 class="accordion-header" id="faqHeading1">
+                            <button class="accordion-button" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#faq1" aria-expanded="true" aria-controls="faq1">
+                                Kapan pendaftaran PPDB 2026 dibuka?
+                            </button>
+                        </h3>
+                        <div id="faq1" class="accordion-collapse collapse show"
+                             aria-labelledby="faqHeading1" data-bs-parent="#faqAccordion">
+                            <div class="accordion-body">
+                                Pendaftaran dibuka dalam tiga gelombang: Gelombang 1 (1 Januari – 28 Februari 2026),
+                                Gelombang 2 (1 Maret – 30 April 2026), dan Gelombang 3 (1 Mei – 30 Juni 2026).
+                                Daftar ulang dilaksanakan 1 – 10 Juli 2026.
+                            </div>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <h3 class="accordion-header" id="faqHeading2">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#faq2" aria-expanded="false" aria-controls="faq2">
+                                Program keahlian apa saja yang tersedia?
+                            </button>
+                        </h3>
+                        <div id="faq2" class="accordion-collapse collapse"
+                             aria-labelledby="faqHeading2" data-bs-parent="#faqAccordion">
+                            <div class="accordion-body">
+                                Tersedia tiga program keahlian: Teknik Komputer &amp; Jaringan (TKJ),
+                                Teknik Kendaraan Ringan (TKR), dan Akuntansi &amp; Keuangan Lembaga (AKL).
+                                Detail tiap jurusan bisa dilihat di bagian Program Keahlian.
+                            </div>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <h3 class="accordion-header" id="faqHeading3">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#faq3" aria-expanded="false" aria-controls="faq3">
+                                Bagaimana cara mendaftar?
+                            </button>
+                        </h3>
+                        <div id="faq3" class="accordion-collapse collapse"
+                             aria-labelledby="faqHeading3" data-bs-parent="#faqAccordion">
+                            <div class="accordion-body">
+                                Isi formulir pendaftaran cepat di bagian PPDB, lalu kirim melalui WhatsApp.
+                                Siapkan juga dokumen persyaratan seperti ijazah/SKHUN, kartu keluarga,
+                                akta kelahiran, dan pas foto 3×4 sebanyak 4 lembar.
+                            </div>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <h3 class="accordion-header" id="faqHeading4">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#faq4" aria-expanded="false" aria-controls="faq4">
+                                Apakah ada informasi beasiswa atau biaya pendidikan?
+                            </button>
+                        </h3>
+                        <div id="faq4" class="accordion-collapse collapse"
+                             aria-labelledby="faqHeading4" data-bs-parent="#faqAccordion">
+                            <div class="accordion-body">
+                                Untuk informasi biaya pendidikan dan program bantuan biaya, silakan hubungi
+                                panitia PPDB melalui WhatsApp 0822-2222-2229 atau telepon (0251) 8661999.
+                            </div>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <h3 class="accordion-header" id="faqHeading5">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#faq5" aria-expanded="false" aria-controls="faq5">
+                                Di mana lokasi SMK Alpanza Bogor?
+                            </button>
+                        </h3>
+                        <div id="faq5" class="accordion-collapse collapse"
+                             aria-labelledby="faqHeading5" data-bs-parent="#faqAccordion">
+                            <div class="accordion-body">
+                                Sekolah berlokasi di Jl. Raya Bogor KM.47, Komplek Ruko Alpanza Center Blok B No.12,
+                                Bojong Nangka, Gunung Putri, Kabupaten Bogor, Jawa Barat 16967. Peta lokasi tersedia
+                                di bagian Kontak.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
     </div>
 </section>
 
@@ -523,6 +665,7 @@
                 <a href="#fasilitas"class="foot-link">Fasilitas</a>
                 <a href="#gallery"  class="foot-link">Galeri</a>
                 <a href="#ppdb"     class="foot-link">PPDB 2026</a>
+                <a href="#faq"      class="foot-link">FAQ</a>
                 <a href="#contact"  class="foot-link">Kontak</a>
             </div>
 
